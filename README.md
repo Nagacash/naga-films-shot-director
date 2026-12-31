@@ -16,6 +16,8 @@
 
 ---
 
+**Read the test:** [the same idea as a vague and a directed prompt, with all four clips](https://www.naga-films.com/blog/en/shot-director-skill).
+
 ## Why
 
 "A cool cinematic video of a mysterious door" gives a model nothing to aim at, and gives you nothing to check. This skill narrows the idea to **one visible change**, then describes what leads to it and what follows.
