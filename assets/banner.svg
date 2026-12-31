@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Naga Films shot director: one shot, one change">
+  <defs>
+    <radialGradient id="l" cx="0.12" cy="0.1" r="0.7"><stop offset="0" stop-color="#bef264" stop-opacity="0.22"/><stop offset="1" stop-color="#bef264" stop-opacity="0"/></radialGradient>
+    <radialGradient id="v" cx="0.9" cy="0.35" r="0.65"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.34"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="360" rx="24" fill="#050505"/>
+  <rect width="1280" height="360" rx="24" fill="url(#l)"/>
+  <rect width="1280" height="360" rx="24" fill="url(#v)"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="80" y="108" fill="#bef264" font-size="22" font-weight="700" letter-spacing="6">NAGA FILMS</text>
+    <text x="80" y="198" fill="#ffffff" font-size="76" font-weight="800">Shot director</text>
+    <text x="80" y="256" fill="#b4b4b8" font-size="30">One shot, one change. From rough idea to clear video prompt.</text>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2">
+    <rect x="940" y="92" width="72" height="54" rx="8"/><rect x="1036" y="92" width="72" height="54" rx="8" stroke="#bef264" stroke-opacity="0.9"/><rect x="1132" y="92" width="72" height="54" rx="8"/>
+  </g>
+</svg>
